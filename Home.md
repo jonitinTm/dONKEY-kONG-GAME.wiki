@@ -34,6 +34,10 @@ Donkey Kong
 
 ## Index
 [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
+[Audio](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Audio)
+[Design](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Design)
+[General Analisis](https://github.com/jonitinTm/Nuestro-proyecto/wiki/General-Analisis)
+[UI](https://github.com/jonitinTm/Nuestro-proyecto/wiki/UI)
 
 
 
