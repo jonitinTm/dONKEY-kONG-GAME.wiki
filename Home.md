@@ -14,6 +14,7 @@ Donkey Kong
 
 ## Game Description
 
+Donkey Kong its a videogame made by Nintendo in 1981. In this game you control "Jumpman" (lately known as Mario) and you will have to rescue a woman 
 
 ## Members 
 *  Marc Flores 
