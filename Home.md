@@ -6,8 +6,6 @@ Team photo
 
 
 ## Game Title:
-![alt](<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/ef520ddc-01a0-4915-9e0b-ae146802aeb3" />)
-
 Donkey Kong
 
 
