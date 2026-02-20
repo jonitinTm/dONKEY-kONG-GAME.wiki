@@ -6,7 +6,8 @@ Team photo
 
 
 ## Game Title:
-![alt](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/SI_3DSVC_DonkeyKong_image1600w.jpg)
+<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/SI_3DSVC_DonkeyKong_image1600w.jpg" width="200" height="400" />
+
 Donkey Kong
 
 
