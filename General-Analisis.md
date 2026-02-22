@@ -15,5 +15,6 @@ Examples of games like this would be:
 ## Release date
 ## History of versions
 # Reference Links
-[Capital Videogames](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/)
-[Crónicas Goomba](https://www.cronicasgoomba.com/2017/11/nes-popeye.html)
+* [Capital Videogames](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/)
+
+* [Crónicas Goomba](https://www.cronicasgoomba.com/2017/11/nes-popeye.html)
