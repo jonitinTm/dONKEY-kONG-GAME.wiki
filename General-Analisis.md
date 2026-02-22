@@ -4,6 +4,12 @@ Donkey Kong belong to the [platformer](https://cursos.frogamesformacion.com/page
 
 # Similar Games
 
+Examples of games like this would be:
+
+* [Shovel Knight](https://shovelknight.fandom.com/es/wiki/Shovel_Knight) is a 2D platformer game developed by [Yacht Club Games](https://www.yachtclubgames.com/) in june of 2014.  In this game, you control you'll have to complete levels by surpassing the enemies and obstacles...
+
+* [Popeye](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/) is an arcade game developed by [Nintendo](https://www.nintendo.com/es-es/?srsltid=AfmBOopm_BQZBlcJCUL2re-MOvO3btg52eRskVNgTH0d9PfbH9x3p5bz) which was put on the market in 1982. In this game you control the mitical character Popeye and you must collect some objects that have been dropped by Olive Oyl who has been kidnapped by Brutus the enemy of this game, these elements will be different in each level. This game is similar to other platformer games, with the diference that you can't jump, the fact that you can't fight Brutus till you eat you spinach after completing the level. Mainly and that its visuals (the sprites represented very well the characters).
+
 # History of the game
 ## Original Creators
 ## Release date
