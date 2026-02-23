@@ -15,7 +15,7 @@ Donkey Kong, is an arcade game developed by Nintendo and released in 1981. Latel
 
 
 **Original creators**
-Nintendo is a videogame company famouse for making games like Donkey Kong and Super Mario Bros. It was founded in 1889 by Fusajiro Yamauchi, but it didn't began making videogames, it started doing card games. It would be lately in 1975 that would entry to the industry, making a game system in cooperation with Mitsubishi Electric.
+Nintendo is a videogame company famouse for making games like Donkey Kong and Super Mario Bros. It was founded in 1889 by Fusajiro Yamauchi, but it didn't began making videogames, it started doing card games. It would be lately in 1975 that would get into the industry, making a game system in cooperation with Mitsubishi Electric.
 
 
 ## Release date
