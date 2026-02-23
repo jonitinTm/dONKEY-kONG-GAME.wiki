@@ -10,6 +10,8 @@ Examples of games like this would be:
 
 * [Popeye](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/) is an arcade game developed by [Nintendo](https://www.nintendo.com/es-es/?srsltid=AfmBOopm_BQZBlcJCUL2re-MOvO3btg52eRskVNgTH0d9PfbH9x3p5bz) which was put on the market in 1982. In this game you control the mitical character Popeye and you must collect some objects that have been dropped by Olive Oyl who has been kidnapped by Brutus the enemy of this game, these elements will be different in each level. This game is similar to other platformer games, with the diference that you can't jump, the fact that you can't fight Brutus till you eat you spinach after completing the level. Mainly and that its visuals (the sprites represented very well the characters).
 
+<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Popeye.jpg" width="250" height="250" />
+
 # History of the game
 Donkey Kong, is an arcade game developed by Nintendo and released in 1981. Lately a NES version would see the light arriving to the players homes. It also would be the first project of the developer Shigeru Miyamoto.
 
