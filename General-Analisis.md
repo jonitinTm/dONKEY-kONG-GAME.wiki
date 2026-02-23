@@ -14,7 +14,7 @@ Examples of games like this would be:
 
 
 # History of the game
-After 3 months of development, Donkey KOng would release in 1981, 
+After 3 months of development, Donkey Kong would release in 1981 for the arcades. A year later, in 1982 it would arrive to the atari consoles
 
 
 **Original creators:**
