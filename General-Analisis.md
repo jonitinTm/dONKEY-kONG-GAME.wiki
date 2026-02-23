@@ -12,14 +12,16 @@ Examples of games like this would be:
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Popeye.jpg" width="250" height="250" />
 
+
 # History of the game
-Donkey Kong, is an arcade game developed by Nintendo and released in 1981. Lately a NES version would see the light arriving to the players homes. It also would be the first project of the developer Shigeru Miyamoto.
+After 3 months of development, Donkey KOng would release in 1981, 
 
 
 **Original creators:**
 
 Nintendo is a videogame company famouse for making games like Donkey Kong and Super Mario Bros. It was founded in 1889 by Fusajiro Yamauchi, but it didn't began making videogames, it started doing card games. It would be lately in 1975 that would get into the industry, making a game system in cooperation with Mitsubishi Electric.
 
+On the other hand, Shigeru Miyamoto is a japanese game developer born in 1952. He joined Nintendo in 1977 being loyal to the company till this day. In fact, Donkey Kong was his first ever videogame, but years later he would reach a bigger success with Super Mario Bros.
 
 ## Release date
 ## History of versions
