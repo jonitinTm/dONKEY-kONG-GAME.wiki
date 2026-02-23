@@ -1,6 +1,6 @@
 # Music
 
-| Left-aligned | Center-aligned | Right-aligned |
-|  :---:         |     :---:      |         :---: |
-| Biel   | ~~Puto~~    | **gay**    |
+| Level| Music | Image of when it starts |
+|  :---:         |     :---:      |  :---: |
+| Biel   | Puto    | gay    |
 | git diff     | git diff       | git diff      |
