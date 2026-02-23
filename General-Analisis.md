@@ -11,10 +11,17 @@ Examples of games like this would be:
 * [Popeye](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/) is an arcade game developed by [Nintendo](https://www.nintendo.com/es-es/?srsltid=AfmBOopm_BQZBlcJCUL2re-MOvO3btg52eRskVNgTH0d9PfbH9x3p5bz) which was put on the market in 1982. In this game you control the mitical character Popeye and you must collect some objects that have been dropped by Olive Oyl who has been kidnapped by Brutus the enemy of this game, these elements will be different in each level. This game is similar to other platformer games, with the diference that you can't jump, the fact that you can't fight Brutus till you eat you spinach after completing the level. Mainly and that its visuals (the sprites represented very well the characters).
 
 # History of the game
-## Original Creators
+Donkey Kong, is an arcade game developed by Nintendo and released in 1981. Lately a NES version would see the light arriving to the players homes. It also would be the first project of the developer Shigeru Miyamoto.
+
+
+**Original creators**
+Nintendo is a videogame company famouse for making games like Donkey Kong and Super Mario Bros. It was founded in 1889 by Fusajiro Yamauchi, but it didn't began making videogames, it started doing card games. It would be lately in 1975 that would entry to the industry, making a game system in cooperation with Mitsubishi Electric.
+
+
 ## Release date
 ## History of versions
 # Reference Links
 * [Capital Videogames](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/)
-
 * [Crónicas Goomba](https://www.cronicasgoomba.com/2017/11/nes-popeye.html)
+* [Nintendo](https://www.nintendo.com/es-es/Hardware/La-historia-de-Nintendo/La-historia-de-Nintendo-625945.html#1889)
+
