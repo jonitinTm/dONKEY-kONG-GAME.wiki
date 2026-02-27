@@ -2,7 +2,7 @@
 # Sprites
 # Level Art
 
-## Normal Barrel
+## Normal Barrel `Enemy Attack`
 
 | Sprites | Name    | Use | Description                          |
 |---------|---------|--------|--------------------------------------|
@@ -38,10 +38,32 @@
 
 | Sprites | Name    | Use | Description                          |
 |---------|---------|--------|--------------------------------------|
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_Emote.gif" width="50"> | Donkey Kong Emote | Visual, On Emote | **2 Frames** for the Barrel |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_Climb.gif" width="50"> | Donkey Kong Climb | Played on Climbing Ladder | **2 Frames** for the Barrel |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_Climb.gif" width="50"> | Donkey Kong Climb `(W/ Princess) | Played on Climbing Ladder `(W/ Princess) | **2 Frames** for the Barrel |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_BarrelGrab.gif" width="50"> | Donkey Kong Barrel Grab | Played on DK grab Barrel | **2 Frames** for the Barrel |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_Emote.gif" width="50"> | Donkey Kong Emote | Visual, On Emote | **2 Frames** for DK |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_Climb.gif" width="50"> | Donkey Kong Climb | Played on Climbing Ladder | **2 Frames** for DK |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_Climb.gif" width="50"> | Donkey Kong Climb `(W/ Princess) | Played on Climbing Ladder `(W/ Princess) | **2 Frames** for DK |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/DK_BarrelGrab.gif" width="50"> | Donkey Kong Barrel Grab | Played on DK grab Barrel | **2 Frames** for DK |
+
+## Fire Sprite `Enemy Character`
+
+| Sprites | Name    | Use | Description                          |
+|---------|---------|--------|--------------------------------------|
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/FireSprite.gif" width="50"> | Fire Sprite Mov | Played Fire Sprite Moving | **2 Frames** for the Sprite |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/FireJump.gif" width="50"> | Fire Sprite Jump | Played on Fire Sprite Jumping | **2 Frames** for the Sprite |
+
+## SUPER Fire Sprite `Enemy Character`
+
+| Sprites | Name    | Use | Description                          |
+|---------|---------|--------|--------------------------------------|
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/BlueFire.gif" width="50"> | Fire Sprite Mov | Played Fire Sprite Moving | **2 Frames** for the Sprite |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/BlueFireJump.gif" width="50"> | Fire Sprite Jump | Played on Fire Sprite Jumping | **2 Frames** for the Sprite |
+
+## Princess `Friendly Character`
+
+| Sprites | Name    | Use | Description                          |
+|---------|---------|--------|--------------------------------------|
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/BlueFire.gif" width="50"> | Fire Sprite Mov | Played Fire Sprite Moving | **2 Frames** for the Sprite |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/BlueFireJump.gif" width="50"> | Fire Sprite Jump | Played on Fire Sprite Jumping | **2 Frames** for the Sprite |
+
 
 
 
