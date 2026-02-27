@@ -1,7 +1,7 @@
 # Music
 
 | Level| Music | Image of when it starts |
-|  :---:         |     :---:      |  :---: |
+|  :---         |     :---:      |  :---: |
 |  Game Startup  |    |     |
 |  Coin Inserted   |        |   |
 |   Stage Introduction 1 |    |     |
