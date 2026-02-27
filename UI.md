@@ -11,4 +11,44 @@ We proceed to the game mode selection and the number of players who will play, w
 
 
 # HUD Analysis
+<img width="214" height="297" alt="image" src="https://github.com/user-attachments/assets/970e10b2-6a0f-45a4-b0c7-e88174d832f2" /><br>
+This is the score screen where we can see the players’ ranking.
+
+
+<img width="504" height="634" alt="image" src="https://github.com/user-attachments/assets/a9f037d9-8fcb-4f8f-9183-81ac9fb06f80" /><br>
+The introductory cutscene where Donkey Kong kidnaps the princess and climbs to the top.
+
+
+<img width="484" height="644" alt="image" src="https://github.com/user-attachments/assets/be686d1a-8525-43fc-901f-1bbc4b06c5de" /><br>
+After climbing up, Donkey Kong sets up the level where the game will be played.
+
+
+<img width="437" height="648" alt="image" src="https://github.com/user-attachments/assets/d712039d-51bc-4264-9b8c-caac6076d3ce" /><br>
+This is the screen that tells us it’s the first level and asks how high we can get — in other words, it gives us the “mission.”
+
+
+<img width="484" height="641" alt="image" src="https://github.com/user-attachments/assets/af19e369-a846-4226-81e0-ac811b1ce6c9" /><br>
+Once in gameplay, the player can climb the ladders to move upward while barrels are being thrown.
+
+<img width="508" height="644" alt="image" src="https://github.com/user-attachments/assets/17a12990-6a33-4405-bbd2-282eb3ef8bb3" /><br>
+The player can pick up the hammer and use it to smash the barrels.
+
+<img width="484" height="644" alt="image" src="https://github.com/user-attachments/assets/38cb85d1-cbc9-4089-8d53-7fb37a68522e" /><br>
+Smashing barrels gives points, which are displayed as follows:
+
+<img width="443" height="620" alt="image" src="https://github.com/user-attachments/assets/90928694-23c0-4258-9c4f-963556314ee5" /><br>
+And once the level is completed, we move to a screen that encourages us to advance to the next one.
+
+
+
 # Sprite sheet of all the UI elements
+<img width="397" height="445" alt="image" src="https://github.com/user-attachments/assets/85c134e5-7ef0-4a4c-910f-ecaae80f8930" /><br>
+<img width="254" height="283" alt="Captura de pantalla 2026-02-23 085606" src="https://github.com/user-attachments/assets/66b15736-8d7d-4f2e-9412-a98aab52c3a2" /><br>
+<img width="214" height="297" alt="image" src="https://github.com/user-attachments/assets/970e10b2-6a0f-45a4-b0c7-e88174d832f2" /><br>
+<img width="504" height="634" alt="image" src="https://github.com/user-attachments/assets/a9f037d9-8fcb-4f8f-9183-81ac9fb06f80" /><br>
+<img width="484" height="644" alt="image" src="https://github.com/user-attachments/assets/be686d1a-8525-43fc-901f-1bbc4b06c5de" /><br>
+<img width="437" height="648" alt="image" src="https://github.com/user-attachments/assets/d712039d-51bc-4264-9b8c-caac6076d3ce" /><br>
+img width="508" height="644" alt="image" src="https://github.com/user-attachments/assets/17a12990-6a33-4405-bbd2-282eb3ef8bb3" /><br>
+img width="508" height="644" alt="image" src="https://github.com/user-attachments/assets/17a12990-6a33-4405-bbd2-282eb3ef8bb3" /><br
+<img width="484" height="644" alt="image" src="https://github.com/user-attachments/assets/38cb85d1-cbc9-4089-8d53-7fb37a68522e" /><br>
+<img width="443" height="620" alt="image" src="https://github.com/user-attachments/assets/90928694-23c0-4258-9c4f-963556314ee5" /><br>
