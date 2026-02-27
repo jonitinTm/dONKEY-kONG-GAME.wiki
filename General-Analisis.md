@@ -12,7 +12,7 @@ Examples of games like this would be:
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Popeye.jpg" width="250" height="250" />
 
-* [Donut Dodo](https://store.steampowered.com/app/1779560/Donut_Dodo/?l=spanish), is a videogame developed by [pixel games sarl-s](https://pixel.games/) and launched in june of 2022. In this game, you control Billy Burns, who is a red headed and barbed chef, your mission is to collect the donuts that are all around the stage, once you collect them all, the giant donut in the middle of the map will become collectable and Donut Dodo will start attacking you. This game's gameplay is based on climbing ladders around the map and doing parkour over the different platforms of the map to collect the donuts and avoid both the enemies and the obstacles of the map.
+* [Donut Dodo](https://store.steampowered.com/app/1779560/Donut_Dodo/?l=spanish), is a videogame developed by [pixel games sarl-s](https://pixel.games/) and launched in june of 2022. In this game, you control Billy Burns, who is a red headed and barbed chef, your mission is to collect the donuts that are all around the stage, once you collect them all, the giant donut in the middle of the map will become collectable and Donut Dodo will start attacking you. This game's gameplay is based on climbing ladders around the map and doing parkour over the different platforms of the map to collect the donuts and avoid both the enemies and the obstacles of the map. It is based on the old classic arcade games like Donkey Kong itself.
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Donut%20Dodo.jpg" width="500" height="400" />
 
