@@ -16,8 +16,13 @@
 |    [Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/12.%20A%20Happy%20Ending.mp3)    |   |
 |  [Hurry !](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/13.%20Hurry!.mp3)  |     |
 |    [Another Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/14.%20Another%20Happy%20Ending.mp3)    |  
-<img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/another%20happy%20ending.png width="200">
- |
+<img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/another%20happy%20ending.png width="200">|
+
+
+
+
+|Effects| Image of when it starts |
+|     :---      |  :---: |
 |  [Walking](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/15.%20Walking.mp3)  |     |
 |   [SFX](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/16%20SFX.mp3)  |      |
 |  [Stomp](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/17.%20Stomp.mp3)  |         |
@@ -25,6 +30,5 @@
 |  [Bonus](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/19.%20Bonus.mp3)  |          |
 |   [Dead](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/20.%20Dead.mp3)  |       |
 |  [Hammer](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/21.%20Hammer%20Kill.mp3)  |          |
-
 
 
