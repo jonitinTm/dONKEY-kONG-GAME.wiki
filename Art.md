@@ -74,17 +74,21 @@
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/XP.gif" width="50"> | XP | Played on hammer smashes enemy | **4 Frames** |
 
 
-## Items `Props`
+## Items `Miscellaneous`
 
 | Sprites | Name    | Use | Frames                          |
 |---------|---------|--------|--------------------------------------|
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Princess_Idle1.png" width="50"> | Princess Idle | Played when princess is idle| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Hammer_Right.png" width="50"> | Hammer Right | Played when player is in hammer time| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Hammer_Up.png" width="50"> | Hammer Up | Played when player is in hammer time| **1 Frame** for the princess |
+
 
 ## User Interface `UI`
 
 | Sprites | Name    | Use | Description                          |
 |---------|---------|--------|--------------------------------------|
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Princess_Idle1.png" width="50"> | Princess Idle | Played when princess is idle| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_100.png" width="50"> | 100p | Played when player is given points| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_100.png" width="50"> | 100p | Played when player is given points| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_100.png" width="50"> | 100p | Played when player is given points| **1 Frame** for the princess |
 
 
 
