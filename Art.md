@@ -85,8 +85,7 @@
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_M_HELP!.png" width="50"> | HELP! | Princess Dialogue| **1 Frame** |
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_GoldenPiston.png" width="50"> | Golden Piston | Prop| **1 Frame** |
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_FloorPart.png" width="50"> | Floor | Prop used for floor| **1 Frame** |
-
-
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/OilFire.gif" width="50"> | Oil Fire | Played on barrel collides with Oil Canister | **4 Frames** |
 
 
 ## User Interface `UI`
