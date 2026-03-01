@@ -8,6 +8,8 @@ Examples of games like this would be:
 
 * This game wich name can be confused with the Michael Jordan's mark logo and the original name of Mario in the Donkey Kong game, is a multi-screen platform released in 1983 by [Epyx](https://www.commodorespain.es/los-juegos-de-neon-de-epyx/) for the Atari 8-bit computers. Here you control Jupiter Jumpman, the top secret  and you must deactivate the bombs planted by the Alienators in their attempt to sabotaje the Jupiter Headquarters. This bombs have been planted aorund the 30 levels of the base. 
 
+The game is based on 30 levels where you have to avoid bombs and eliminate enemies like robots, vampires and UFOs. For it, you have (at the beginning at least) 7 lifes. Because of its succeed, a lite version of the game with 12 new levels was released the same year.
+
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Jumpman.jpg" width="300" height="250" />
 
 * [Popeye](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/) is an arcade game developed by [Nintendo](https://www.nintendo.com/es-es/?srsltid=AfmBOopm_BQZBlcJCUL2re-MOvO3btg52eRskVNgTH0d9PfbH9x3p5bz) which was put on the market in 1982. In this game you control the mitical character Popeye and you must collect some objects that have been dropped by Olive Oyl who has been kidnapped by Brutus the enemy of this game, these elements will be different in each level. This game is similar to other platformer games, with the diference that you can't jump, the fact that you can't fight Brutus till you eat you spinach after completing the level. Mainly and that its visuals (the sprites represented very well the characters).
