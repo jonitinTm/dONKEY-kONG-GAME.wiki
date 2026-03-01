@@ -6,9 +6,6 @@ The plot of the game is: "Taking place in the year 1981, a giant ape named Donke
 -All the scoring has been calculated and added as it is situated in the original game<br>
  
 ## Item/Objects
-
-### Level 1 – 25m (Barrels Stage)
-
 | Image | Name | Hit Points | Points | Description | Found in |
 |-------|------|------------|--------|-------------|----------|
 | <img src ="https://media.tenor.com/2uYLHXwImzUAAAAj/kong-donkey.gif" wdith="100"> | Donkey Kong | - | - | Throws barrels from the top platform | Level 1 |
