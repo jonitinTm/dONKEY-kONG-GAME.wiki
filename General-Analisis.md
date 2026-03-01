@@ -6,10 +6,7 @@ Donkey Kong belong to the [platformer](https://cursos.frogamesformacion.com/page
 
 Examples of games like this would be:
 
-* https://www.retrogamesreview.co.uk/2015/06/jumpman-c64-review.html
-https://metodologic.net/2016/10/03/la-historia-de-epyx/
-https://evercade.info/wp-content/uploads/2022/07/Jumpman_-_1983_-_Epyx_Inc..pdf
-
+* This game wich name can be confused with the Michael Jordan's mark logo and the original name of Mario in the Donkey Kong game, is a multi-screen platform released in 1983 by [Epyx](https://www.commodorespain.es/los-juegos-de-neon-de-epyx/) for the Atari 8-bit computers. Here you control Jupiter Jumpman, the top secret  and you must deactivate the bombs planted by the Alienators in their attempt to sabotaje the Jupiter Headquarters. This bombs have been planted aorund the 30 levels of the base. 
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Jumpman.jpg" width="300" height="250" />
 
@@ -39,4 +36,6 @@ On the other hand, Shigeru Miyamoto is a japanese game developer born in 1952. H
 * [Crónicas Goomba](https://www.cronicasgoomba.com/2017/11/nes-popeye.html)
 * [Nintendo](https://www.nintendo.com/es-es/Hardware/La-historia-de-Nintendo/La-historia-de-Nintendo-625945.html#1889)
 * [Extreme Improve Extreamed](https://xstreamed.tv/donut-dodo-review-atari-vcs-nintendo-switch/)
+* [Retro Game Reviews](https://www.retrogamesreview.co.uk/2015/06/jumpman-c64-review.html)
+* [Jumpman instructions manual](https://evercade.info/wp-content/uploads/2022/07/Jumpman_-_1983_-_Epyx_Inc..pdf)
 
