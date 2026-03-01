@@ -12,7 +12,7 @@ The plot of the game is: "Taking place in the year 1981, a giant ape named Donke
 | Image | Name | Hit Points | Points | Description | Found in |
 |-------|------|------------|--------|-------------|----------|
 | ![](https://media.tenor.com/2uYLHXwImzUAAAAj/kong-donkey.gif) | Donkey Kong | - | - | Throws barrels from the top platform | Level 1 |
-| ![](images/barrel.png) | Barrel | 1 | 100 | Rolls down the platforms. Player must jump over it | Level 1 |
+| ![]() | Barrel | 1 | 100 | Rolls down the platforms. Player must jump over it | Level 1 |
 | ![](images/fire.png) | Fire Enemy | 1 | 100 | Spawns from the oil barrel and moves along platforms | Level 1 |
 | ![](images/hammer.png) | Hammer | - | - | Allows the player to destroy barrels and fire enemies temporarily | Level 1 |
 | ![](images/oil-barrel.png) | Oil Barrel | - | - | Located at bottom left. When ignited, spawns fire enemies | Level 1 |
