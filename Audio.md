@@ -21,12 +21,12 @@
 
 
 # SFX- List of effects
-Here you will find all the links to the specific sounds. They are in all the formats to be used to implement them to the videogame. So to be heard is necessary to download them
+Here you will find all the links to the specific sounds. They are in all the formats to be used to implement them to the video game. So to be heard is necessary to download them
 
 
 # Special sounds
 
-All this soundseffects are used during the gamplay to complement the backround sounds effects.
+All these sounds effects which are used during the gameplay, are to complement the background sounds effects.
 
 - [Walking](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/15.%20Walking.mp3)  
 - [SFX](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/16%20SFX.mp3)  
