@@ -36,6 +36,12 @@ The player can pick up the hammer and use it to smash the barrels.
 <img width="484" height="644" alt="image" src="https://github.com/user-attachments/assets/38cb85d1-cbc9-4089-8d53-7fb37a68522e" /><br><br>
 Smashing barrels gives points, which are displayed as follows:
 
+<img width="401" height="555" alt="image" src="https://github.com/user-attachments/assets/cba0a968-451e-4cf2-bc84-2ca02ecb7b70" /><br><br>
+After reaching the top, the end-of-level cutscene is shown, where the player reunites with the princess.
+
+<img width="404" height="566" alt="image" src="https://github.com/user-attachments/assets/b98e31e5-bac9-4361-a663-c9e023e8e475" /><br><br>
+The cutscene ends with the princess being kidnapped again and taken even higher, setting up progression to the next level.
+
 <img width="443" height="620" alt="image" src="https://github.com/user-attachments/assets/90928694-23c0-4258-9c4f-963556314ee5" /><br><br>
 And once the level is completed, we move to a screen that encourages us to advance to the next one.
 
@@ -57,5 +63,7 @@ This is the second level, which begins and introduces new items and mechanics.
 <img width="508" height="644" alt="image" src="https://github.com/user-attachments/assets/17a12990-6a33-4405-bbd2-282eb3ef8bb3" /><br><br>
 <img width="508" height="644" alt="image" src="https://github.com/user-attachments/assets/17a12990-6a33-4405-bbd2-282eb3ef8bb3" /><br<br>
 <img width="484" height="644" alt="image" src="https://github.com/user-attachments/assets/38cb85d1-cbc9-4089-8d53-7fb37a68522e" /><br><br>
+<img width="401" height="555" alt="image" src="https://github.com/user-attachments/assets/cba0a968-451e-4cf2-bc84-2ca02ecb7b70" /><br><br>
+<img width="404" height="566" alt="image" src="https://github.com/user-attachments/assets/b98e31e5-bac9-4361-a663-c9e023e8e475" /><br><br>
 <img width="443" height="620" alt="image" src="https://github.com/user-attachments/assets/90928694-23c0-4258-9c4f-963556314ee5" /><br><br>
 <img width="477" height="643" alt="image" src="https://github.com/user-attachments/assets/1aeebfa1-b33c-4c83-b254-86a719913a27" /><br><br>
