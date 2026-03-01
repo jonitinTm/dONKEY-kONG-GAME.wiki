@@ -5,7 +5,7 @@ The plot of the game is: "Taking place in the year 1981, a giant ape named Donke
 -All the names have been serchet and descrive same the original game <br>
 -All the scoring has been calculated and added as it is situated in the original game<br>
  
-## item/objects
+## Item/Objects
 
 ### Level 1 – 25m (Barrels Stage)
 
