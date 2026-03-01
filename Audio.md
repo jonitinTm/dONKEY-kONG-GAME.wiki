@@ -13,8 +13,8 @@
 |  [Stage 2 Springboard](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/09.%20Stage%202%20Springboard.mp3)  |  <img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/stage%202.png width="200">   |
 |    [Stage 4 Donkey Kongs Lair](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/10.%20Stage%204%20Donkey%20Kong's%20Lair.mp3)    |   |
 |  [ Stage Cleared 2](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/11.%20Stage%20Cleared%202.mp3)  |  <img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/stage%202.png width="200">   |
-|    [Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/12.%20A%20Happy%20Ending.mp3)    |   |
-|  [Hurry !](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/13.%20Hurry!.mp3)  |     |
+|    [Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/12.%20A%20Happy%20Ending.mp3)    |  <img src= https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/stage%20cleared.png  width="200">  |
+|  [Hurry !](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/13.%20Hurry!.mp3)  |  <img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/Hurry%20up.png  width="200">   | 
 |    [Another Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/14.%20Another%20Happy%20Ending.mp3)|  <img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/another%20happy%20ending.png width="200">|
 
 
