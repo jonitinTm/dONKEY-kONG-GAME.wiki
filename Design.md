@@ -12,7 +12,7 @@ The plot of the game is: "Taking place in the year 1981, a giant ape named Donke
 | Image | Name | Hit Points | Points | Description | Found in |
 |-------|------|------------|--------|-------------|----------|
 | <img src ="https://media.tenor.com/2uYLHXwImzUAAAAj/kong-donkey.gif" wdith="100"> | Donkey Kong | - | - | Throws barrels from the top platform | Level 1 |
-| ![]() | Barrel | 1 | 100 | Rolls down the platforms. Player must jump over it | Level 1 |
+|  <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/BarrelFall.gif" width="100"> | Barrel | 1 | 100 | Rolls down the platforms. Player must jump over it | Level 1 |
 | <img src = "https://images.wikidexcdn.net/mwuploads/esssbwiki/4/42/latest/20170530205256/Fuego_en_Donkey_Kong.png" width ="150"> | Fire Enemy | 1 | 100 | Spawns from the oil barrel and moves along platforms | Level 1 |
 | <img str = "https://www.spriters-resource.com/media/gifs/7/252263-6860.gif?updated=1771351842" wdith ="200"> | Hammer | - | - | Allows the player to destroy barrels and fire enemies temporarily | Level 1 |
 | ![](https://images.squarespace-cdn.com/content/v1/527a4f67e4b093073ae10edd/1396372777215-986B1JK3YU8701F5J2YB/image-asset.gif) | Oil Barrel | - | - | Located at bottom left. When ignited, spawns fire enemies | Level 1 |
