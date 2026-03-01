@@ -39,5 +39,5 @@ All this soundseffects are used during the gamplay to complement the backround s
 
 
 # General Sounds Folder
-click [here](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/15.%20Walking.mp3) to check the entire SFX folder
+click [here](https://github.com/jonitinTm/dONKEY-kONG-GAME/tree/main/Assets/Nuevo%20audio) to check the entire SFX folder
 
