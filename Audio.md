@@ -15,20 +15,29 @@
 |  [ Stage Cleared 2](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/11.%20Stage%20Cleared%202.mp3)  |  <img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/stage%202.png width="200">   |
 |    [Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/12.%20A%20Happy%20Ending.mp3)    |   |
 |  [Hurry !](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/13.%20Hurry!.mp3)  |     |
-|    [Another Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/14.%20Another%20Happy%20Ending.mp3)    |  
-<img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/another%20happy%20ending.png width="200">|
+|    [Another Happy Ending](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/14.%20Another%20Happy%20Ending.mp3)|  <img src=https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/fotos%20audio/another%20happy%20ending.png width="200">|
 
 
 
 
-|Effects| Image of when it starts |
-|     :---      |  :---: |
-|  [Walking](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/15.%20Walking.mp3)  |     |
-|   [SFX](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/16%20SFX.mp3)  |      |
-|  [Stomp](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/17.%20Stomp.mp3)  |         |
-|   [Fall](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/18.%20Fall.mp3)  |      |
-|  [Bonus](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/19.%20Bonus.mp3)  |          |
-|   [Dead](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/20.%20Dead.mp3)  |       |
-|  [Hammer](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/21.%20Hammer%20Kill.mp3)  |          |
+# SFX- List of effects
+Here you will find all the links to the specific sounds. They are in all the formats to be used to implement them to the videogame. So to be heard is necessary to download them
 
+
+# Special sounds
+
+All this soundseffects are used during the gamplay to complement the backround sounds effects.
+
+- [Walking](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/15.%20Walking.mp3)  
+- [SFX](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/16%20SFX.mp3)  
+- [Stomp](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/17.%20Stomp.mp3)  
+- [Fall](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/18.%20Fall.mp3)
+- [Bonus](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/19.%20Bonus.mp3)  
+- [Dead](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/20.%20Dead.mp3)  
+- [Hammer](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/21.%20Hammer%20Kill.mp3)  
+
+
+
+# General Sounds Folder
+click [here](https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Assets/Nuevo%20audio/mp3/15.%20Walking.mp3) to check the entire SFX folder
 
