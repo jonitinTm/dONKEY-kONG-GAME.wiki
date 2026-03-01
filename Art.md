@@ -78,24 +78,32 @@
 
 | Sprites | Name    | Use | Frames                          |
 |---------|---------|--------|--------------------------------------|
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Hammer_Right.png" width="50"> | Hammer Right | Played when player is in hammer time| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Hammer_Up.png" width="50"> | Hammer Up | Played when player is in hammer time| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Hammer_Right.png" width="50"> | Hammer Right | Played when player is in hammer time| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Hammer_Up.png" width="50"> | Hammer Up | Played when player is in hammer time| **1 Frame**  |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_OilCanister.png" width="50"> | Oil Canister | Prop| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Ladder.png" width="50"> | Ladder | Prop for player climbing| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_M_HELP!.png" width="50"> | HELP! | Princess Dialogue| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_GoldenPiston.png" width="50"> | Golden Piston | Prop| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_FloorPart.png" width="50"> | Floor | Prop used for floor| **1 Frame** |
+
+
 
 
 ## User Interface `UI`
 
 | Sprites | Name    | Use | Description                          |
 |---------|---------|--------|--------------------------------------|
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_100.png" width="50"> | 100p | Played when player is given points| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_200.png" width="50"> | 200p | Played when player is given points| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_300.png" width="50"> | 300p | Played when player is given points| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_500.png" width="50"> | 500p | Played when player is given points| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_800.png" width="50"> | 800p | Played when player is given points| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_1up.png" width="50"> | 1UP | "Health"| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_BonusScore.png" width="50"> | BonusScreen | Shows bonus points box| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_CurrentLevel.png" width="50"> | Current Level | Current Level| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_HighScore.png" width="50"> | HighScore | Current Highscore| **1 Frame** for the princess |
-| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_Numbers.png" width="50"> | Number Texture Atlas | Atlas for number textures| **1 Frame** for the princess |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_100.png" width="50"> | 100p | Played when player is given points| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_200.png" width="50"> | 200p | Played when player is given points| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_300.png" width="50"> | 300p | Played when player is given points| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_500.png" width="50"> | 500p | Played when player is given points| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Points_800.png" width="50"> | 800p | Played when player is given points| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_1up.png" width="50"> | 1UP | "Health"| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_BonusScore.png" width="50"> | BonusScreen | Shows bonus points box| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_CurrentLevel.png" width="50"> | Current Level | Current Level| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_HighScore.png" width="50"> | HighScore | Current Highscore| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_Numbers.png" width="50"> | Number Texture Atlas | Atlas for number textures| **1 Frame** |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Kong_StartScreen.png" width="50"> | Kong Start Screen | Start Screen prop| **1 Frame** |
 
 
 
