@@ -16,5 +16,14 @@ The plot of the game is: "Taking place in the year 1981, a giant ape named Donke
 | <img src="https://static.wikia.nocookie.net/donkey-kong-1981/images/f/f4/Pauline_(1981).png/revision/latest?cb=20180807011023" width= "100"> | Princes | - | - | Character to rescue at the top platform | Level 1 |
 
 # Gameplay
+The goal of the game is to reach the top of the stage in order to rescue the princess from Donkey Kong. Once Mario reaches the top, Donkey Kong kidnaps the princess again, and we move on to the next stage. 
+
+To reach the top, Mario must climb through platforms that look like construction scaffoldings connected with ladders. While climbing, the player has to avoid various obstacles that Donkey Kong throws, such as rolling barrels, fireballs and other hazards
+
+
+Mario, during the gameplay can move right and left, climb up and down ladders and jump over obstacles. Timing and precision are very important, because any touch  from an enemy or even falling from a high platform will cause to mare lose a life.
+
+Every level has a different layout, but the main idea is always the same: avoid obstacles, climb to the top, and rescue the princess before the time runs out. The game becomes progressively harder every level you clear.
+
 
 # Controls
