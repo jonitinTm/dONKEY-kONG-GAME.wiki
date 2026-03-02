@@ -29,6 +29,18 @@ Mario, during the gameplay can move right and left, climb up and down ladders an
 
 Every level has a different layout, but the main idea is always the same: avoid obstacles, climb to the top, and rescue the princess before the time runs out. The game becomes progressively harder every level you clear.
 
+## Score and lives
+To gain more points, you must collect the items around the map, jump over the enemies, destroy them, win the level before the bonus count-down moves to 0 (each second, the bonus decreases by 100) and destroy the plates that holds the beams. Each of this actions will provide you a different amount of points.
+
+| Action| Score|
+|-------|------|
+|Jump Over enemies|100 points|
+|Plate destruction|100 points|
+|Item collection|500 points|
+|Destroy enemies and obstacles|300-800 points|
+|Bonus|0-5000 points|
+
+At the start of the game, you have 3 lives, one of these will be lost every time an enemy hits you and gained when you are the one who gives the hit, because the limit is 3, lives won't be gained after reaching as amount as the number.
 
 # Controls
 
