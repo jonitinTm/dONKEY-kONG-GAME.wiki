@@ -6,9 +6,9 @@ Donkey Kong belong to the [platformer](https://cursos.frogamesformacion.com/page
 
 Examples of games like this would be:
 
-* This game wich name can be confused with the Michael Jordan's mark logo and the original name of Mario in the Donkey Kong game, is a multi-screen platform released in 1983 by [Epyx](https://www.commodorespain.es/los-juegos-de-neon-de-epyx/) for the Atari 8-bit computers. Here you control Jupiter Jumpman, the top secret  and you must deactivate the bombs planted by the Alienators in their attempt to sabotaje the Jupiter Headquarters. This bombs have been planted aorund the 30 levels of the base. 
+* This game which name can be confused with the Michael Jordan's mark logo and the original name of Mario in the Donkey Kong game, is a multi-screen platform released in 1983 by [Epyx](https://www.commodorespain.es/los-juegos-de-neon-de-epyx/) for the Atari 8-bit computers. Here you control Jupiter Jumpman, the top secret  and you must deactivate the bombs planted by the Alienators in their attempt to sabotaje the Jupiter Headquarters. This bombs have been planted aorund the 30 levels of the base. 
 
-The game is based on 30 levels where you have to avoid bombs and eliminate enemies like robots, vampires and UFOs. For it, you have (at the beginning at least) 7 lifes. Because of its succeed, a lite version of the game with 12 new levels was released the same year.
+The game is based on 30 levels where you have to avoid bombs and eliminate enemies like robots, vampires and UFOs. For it, you have (at the beginning at least) 7 lives. Because of its succeed, a lite version of the game with 12 new levels was released the same year.
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Jumpman.jpg" width="300" height="250" />
 
@@ -22,17 +22,29 @@ The game is based on 30 levels where you have to avoid bombs and eliminate enemi
 
 
 # History of the game
-After 3 months of development, Donkey Kong would release in 1981 for the arcades. A year later, in 1982 it would arrive to the atari consoles
+
+**Donkey Kong versions and secuels**
+After 3 months of development, Donkey Kong would release in 1981 for the arcades. 
+
+A year later, in 1982 it would arrive to the atari consoles. 
+
+Finally, in 1994, a Game Boy version which merged the original levels with new scenarios and mechanics.
+
+After the first game's success, new secuels would also appear:
+
+* Donkey Kong Jr
+
+* Donkey Kong 2
 
 
 **Original creators:**
 
-Nintendo is a videogame company famouse for making games like Donkey Kong and Super Mario Bros. It was founded in 1889 by Fusajiro Yamauchi, but it didn't began making videogames, it started doing card games. It would be lately in 1975 that would get into the industry, making a game system in cooperation with Mitsubishi Electric.
+Nintendo is a videogame company famouse for making games like Donkey Kong and Super Mario Bros. It was founded in 1889 by Fusajiro Yamauchi, but it didn't began making videogames, it started doing card games. It would be lately in 1975 that would get into the industry, making a videogame system in cooperation with Mitsubishi Electric becoming EVR Race their first videogame and Othello: Computer Othello their first arcade game.
 
-On the other hand, Shigeru Miyamoto is a japanese game developer born in 1952. He joined Nintendo in 1977 being loyal to the company till this day. In fact, Donkey Kong was his first ever videogame, but years later he would reach a bigger success with Super Mario Bros.
+On the other hand, Shigeru Miyamoto is a japanese game developer born in 1952. He joined Nintendo in 1977 being loyal to the company till this days. In fact, Donkey Kong was his first ever videogame, but years later he would reach a bigger success with Super Mario Bros. Nowadays, he is less focused on being the productor of games and helps more to promote them and make nintendo know that his retirement is getting closer so they start thinking and acting to be ready for that moment.
 
-## Release date
-## History of versions
+
+
 # Reference Links
 * [Capital Videogames](https://www.capitalvideogames.com/la-historia-del-videojuego-de-arcade-de-popeye/)
 * [Crónicas Goomba](https://www.cronicasgoomba.com/2017/11/nes-popeye.html)
@@ -40,4 +52,5 @@ On the other hand, Shigeru Miyamoto is a japanese game developer born in 1952. H
 * [Extreme Improve Extreamed](https://xstreamed.tv/donut-dodo-review-atari-vcs-nintendo-switch/)
 * [Retro Game Reviews](https://www.retrogamesreview.co.uk/2015/06/jumpman-c64-review.html)
 * [Jumpman instructions manual](https://evercade.info/wp-content/uploads/2022/07/Jumpman_-_1983_-_Epyx_Inc..pdf)
+* [fnac](https://www.fnac.es/Donkey-Kong-Historia-evolucion-y-legado-del-simio-mas-iconico-de-Nintendo/cp15628/w-4)
 
