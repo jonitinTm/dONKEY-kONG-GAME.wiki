@@ -29,3 +29,5 @@ Every level has a different layout, but the main idea is always the same: avoid 
 # Controls
 
 The controls of this game are simple and easy to understand. It is comoposed on a joystick that can be moved in four directions a button to jump and 2 buttons to select if you are going to play alone or with a friend, one using the joystic and the other pressing the button.
+
+<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Controles.jpg" width="1000" height="500" />
