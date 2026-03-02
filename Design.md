@@ -44,6 +44,6 @@ At the start of the game, you have 3 lives, one of these will be lost every time
 
 # Controls
 
-The controls of this game are simple and easy to understand. It is comoposed on a joystick that can be moved in four directions a button to jump and 2 buttons to select if you are going to play alone or with a friend, one using the joystic and the other pressing the button.
+The controls of this game are simple and easy to understand. It is comoposed on a joystick that can be moved in four directions a button to jump and 2 buttons to select if you are going to play alone or with a friend, making a second character appear.
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Controles.jpg" width="1000" height="500" />
