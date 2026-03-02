@@ -13,7 +13,7 @@ The plot of the game is: "Taking place in the year 1981, a giant ape named Donke
 |<img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/FireSprite.gif" width="100"> | Fire Enemy | 1 | 100 | Spawns from the oil barrel and moves along platforms | Level 1 |
 | <img src = "https://i.ytimg.com/vi/e5UngF1YUhI/hqdefault.jpg" wdith ="100"> | Hammer | - | - | Allows the player to destroy barrels and fire enemies temporarily | Level 1 |
 | <img src ="https://images.squarespace-cdn.com/content/v1/527a4f67e4b093073ae10edd/1396372777215-986B1JK3YU8701F5J2YB/image-asset.gif" wdith="50">| Oil Barrel | - | - | Located at bottom left. When ignited, spawns fire enemies | Level 1 |
-| <img src="https://static.wikia.nocookie.net/donkey-kong-1981/images/f/f4/Pauline_(1981).png/revision/latest?cb=20180807011023" width= "100"> | Princess | - | - | Character to rescue at the top platform | Level 1 |
+| <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Wiki/AssetsForWiki/AnimatedSprites/PrincessWalk.gif" width="100">  | Princess | - | - | Character to rescue at the top platform | Level 1 |
 
 # Gameplay
 The goal of the game is to reach the top of the stage in order to rescue the princess from Donkey Kong. Once Mario reaches the top, Donkey Kong kidnaps the princess again, and we move on to the next stage. 
