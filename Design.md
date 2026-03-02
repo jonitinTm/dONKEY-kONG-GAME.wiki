@@ -36,7 +36,7 @@ To gain more points, you must collect the items around the map, jump over the en
 |-------|------|
 |Jump Over enemies|100 points|
 |Plate destruction|100 points|
-|Item collection|500 points|
+|Item collection|300-800 points|
 |Destroy enemies and obstacles|300-800 points|
 |Bonus|0-5000 points|
 
