@@ -28,15 +28,26 @@ After 3 months of development, Donkey Kong would release in 1981 for the arcades
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Arcade.webp" width="500" height="400" />
 
 A year later, in 1982 it would arrive to the atari consoles. 
+
 <img src = "https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Atari%20Kong.png" width="500" height="400" />
+
 Finally, in 1994, a Game Boy version which merged the original levels with new scenarios and mechanics.
+
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Game%20boy.webp" width="500" height="400" />
+
 After the first game's success, new secuels would also appear:
 
 * Donkey Kong Jr
+
+
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Donkey_Kong_Jr._NES_EUR.webp" width="500" height="400" />
+
+
 * Donkey Kong 2
-<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Arcade.webp" width="500" height="400" />
+
+
+<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/DK2.jpg" width="500" height="400" />
+
 
 **Original creators:**
 
