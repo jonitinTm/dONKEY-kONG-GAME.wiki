@@ -1,6 +1,5 @@
 # Mood Analisis
-# Sprites
-# Level Art
+# Sprites and level art
 
 ## Normal Barrel `Enemy Attack`
 
