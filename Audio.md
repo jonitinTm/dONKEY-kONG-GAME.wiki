@@ -24,7 +24,7 @@
 Here you will find all the links to the specific sounds. They are in all the formats to be used to implement them to the video game. So to be heard is necessary to download them
 
 
-# Special sounds
+### Special sounds
 
 All these sounds effects which are used during the gameplay, are to complement the background sounds effects.
 
@@ -38,6 +38,6 @@ All these sounds effects which are used during the gameplay, are to complement t
 
 
 
-# General Sounds Folder
+### General Sounds Folder
 click [here](https://github.com/jonitinTm/dONKEY-kONG-GAME/tree/main/Assets/Nuevo%20audio) to check the entire SFX folder
 
