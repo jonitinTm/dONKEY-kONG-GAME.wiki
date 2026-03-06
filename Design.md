@@ -6,7 +6,7 @@
 <img width="853" height="1079" alt="image" src="https://github.com/user-attachments/assets/3ee3300e-0412-43ea-93c8-6ac232039f1e" />
 
 The plot of the game is: "Taking place in the year 1981, a giant ape named Donkey Kong has kidnapped a princes, and it is up to the hero, Jumpman , to rescue her by navigating through a series of dangerous platforms." So Donkey Kong is a game that follows a classic rescue story, where the player faces increasingly difficult obstacles to save the captive. During the game, we observe a level progression, starting with simpler platforms and moving to more complex arrangements with moving barrels, fireballs, and other hazards. 
-# Analysis of each level
+# Gameplay
 -All the items and obstacles that have been studied are from level 1 to level 2<br>
 -All the names have been serchet and descrive same the original game <br>
 -All the scoring has been calculated and added as it is situated in the original game<br>
