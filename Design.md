@@ -1,4 +1,6 @@
 # Narrative structure
+<img width="91" height="64" alt="image" src="https://github.com/user-attachments/assets/db2d1850-1000-47ae-a960-e43c2f3e1d05" />
+
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5d055e02-fe19-490c-9673-754f1597033b" />
 <img width="306" height="412" alt="image" src="https://github.com/user-attachments/assets/6f762449-dad7-4294-a970-e90dd9f0cea9" />
 <img width="853" height="1079" alt="image" src="https://github.com/user-attachments/assets/3ee3300e-0412-43ea-93c8-6ac232039f1e" />
