@@ -42,7 +42,7 @@ To gain more points, you must collect the items around the map, jump over the en
 
 At the start of the game, you have 3 lives, one of these will be lost every time an enemy hits you and gained when you are the one who gives the hit, because the limit is 3, lives won't be gained after reaching as amount as the number.
 
-<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Vidas.png" width="200" height="50" />
+<img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Vidas.png" width="150" height="50" />
 
 # Controls
 
