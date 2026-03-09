@@ -34,7 +34,7 @@ At the start of the game, you have 3 lives, one of these will be lost every time
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/5d055e02-fe19-490c-9673-754f1597033b" />
 
-In the first level of the game, you must climb to the top of the amount of beams in the map using the stairs that are on them, there are 7 beams to climb to beat this level and you will encounter few items that will help you to deal with the barrels.
+In the first level of the game, we start with the first event, Donkey Kong climbing and jumping making the beams start to fall. Here, you must climb to the top of the amount of beams in the map using the stairs that are on them, there are 7 beams to climb to beat this level and you will encounter few items (also in the following maps) that will activate an event that will help you to deal with the barrels.
 
 
 <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/3ee3300e-0412-43ea-93c8-6ac232039f1e" />
@@ -47,7 +47,7 @@ Every time you beat a level you will reach this screen with a different color of
 
 <img width="91" height="64" alt="image" src="https://github.com/user-attachments/assets/db2d1850-1000-47ae-a960-e43c2f3e1d05" />
 
-After you manage to break all the plates, the beams will start falling taking Donkey Kong with them, making you beat the level.
+After you manage to break all the plates you unlock the final event: the beams will start falling taking Donkey Kong with them, making you beat the level.
 
 # Controls
 
