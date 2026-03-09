@@ -41,3 +41,11 @@ All these sounds effects which are used during the gameplay, are to complement t
 ### General Sounds Folder
 click [here](https://github.com/jonitinTm/dONKEY-kONG-GAME/tree/main/Assets/Nuevo%20audio) to check the entire SFX folder
 
+## Index
+* [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
+* [Audio](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Audio)
+* [Design](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Design)
+* [General Analisis](https://github.com/jonitinTm/Nuestro-proyecto/wiki/General-Analisis)
+* [UI](https://github.com/jonitinTm/Nuestro-proyecto/wiki/UI)
+
+
