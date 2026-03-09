@@ -1,4 +1,18 @@
-# Mood Analisis
+# Mood Analisis and concept art
+
+Donkey Kong for arcades mades use of a colorfull 2D, where red and blue are used to show the user where to travel, white is used for text and orange for the obstacles, while orange is used for the obstacles. The map art provides us the view of a building being build, it can be seen because of the beams and the stairs placed all over the map, but also in barrels Donkey Kong throws at us. Other obstacles like the flames would represent the destruction the building is suffering.
+
+As an extra data, the fact of the giant monkey climbing a building with a kidnapped woman represents King Kong, the giant monkey that appeared in movies for the first time in 1933.
+
+
+Concept Art: Donkey Kong<br>
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/9daf8d4f-2656-4bdd-9a71-a84472156b10" /><br>
+Concept Art: Jumpman<br>
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/effc7e5c-21b1-495d-9530-bd0aab469915" /><br>
+Concept Art: Princess<br>
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/95ff72ee-2e46-4866-94e9-05bf8e27d98c" /><br>
+Concept Art: Gameplay<br>
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/33de1394-4aab-4e22-a6de-87564cdb8da7" /><br>
 ### Sprites and level art
 
 ## Normal Barrel `Enemy Attack`
@@ -102,16 +116,6 @@
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_HighScore.png" width="50"> | HighScore | Current Highscore| **1 Frame** |
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_UI_Numbers.png" width="50"> | Number Texture Atlas | Atlas for number textures| **1 Frame** |
 | <img src="https://raw.githubusercontent.com/jonitinTm/dONKEY-kONG-GAME/main/Assets/Textures/_-_ALL_Files_-_/Dk_Kong_StartScreen.png" width="50"> | Kong Start Screen | Start Screen prop| **1 Frame** |
- 
-## Concept Art
-Concept Art: Donkey Kong<br>
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/9daf8d4f-2656-4bdd-9a71-a84472156b10" /><br>
-Concept Art: Jumpman<br>
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/effc7e5c-21b1-495d-9530-bd0aab469915" /><br>
-Concept Art: Princess<br>
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/95ff72ee-2e46-4866-94e9-05bf8e27d98c" /><br>
-Concept Art: Gameplay<br>
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/33de1394-4aab-4e22-a6de-87564cdb8da7" /><br>
 
 ## Index
 * [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
