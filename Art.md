@@ -1,6 +1,6 @@
 # Mood Analisis and concept art
 
-Donkey Kong for arcades mades use of a colorfull 2D, where red and blue are used to show the user where to travel, white is used for text and orange for the obstacles, while orange is used for the obstacles. The map art provides us the view of a building being build, it can be seen because of the beams and the stairs placed all over the map, but also in barrels Donkey Kong throws at us. Other obstacles like the flames would represent the destruction the building is suffering.
+Donkey Kong for arcades mades use of a colorfull 2D, where red and blue are used to show the user where to travel, white is used for text and orange for the obstacles, while orange is used for the obstacles. The map art provides us the view of a building being build, it can be seen because of the beams and the stairs placed all over the map, but also in barrels Donkey Kong throws at us. Other obstacles like the flames would represent the destruction the building is suffering. 
 
 As an extra data, the fact of the giant monkey climbing a building with a kidnapped woman represents King Kong, the giant monkey that appeared in movies for the first time in 1933.
 
