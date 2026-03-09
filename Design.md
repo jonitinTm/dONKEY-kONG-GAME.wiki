@@ -54,3 +54,10 @@ After you manage to break all the plates you unlock the final event: the beams w
 The controls of this game are simple and easy to understand. It is comoposed on a joystick that can be moved in four directions a button to jump and 2 buttons to select if you are going to play alone or with a friend, making a second character appear.
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/Controles.jpg" width="1000" height="500" />
+
+## Index
+* [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
+* [Audio](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Audio)
+* [Design](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Design)
+* [General Analisis](https://github.com/jonitinTm/Nuestro-proyecto/wiki/General-Analisis)
+* [UI](https://github.com/jonitinTm/Nuestro-proyecto/wiki/UI)
