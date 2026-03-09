@@ -67,3 +67,11 @@ This is the second level, which begins and introduces new items and mechanics.
 <img width="404" height="566" alt="image" src="https://github.com/user-attachments/assets/b98e31e5-bac9-4361-a663-c9e023e8e475" /><br><br>
 <img width="443" height="620" alt="image" src="https://github.com/user-attachments/assets/90928694-23c0-4258-9c4f-963556314ee5" /><br><br>
 <img width="477" height="643" alt="image" src="https://github.com/user-attachments/assets/1aeebfa1-b33c-4c83-b254-86a719913a27" /><br><br>
+
+## Index
+* [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
+* [Audio](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Audio)
+* [Design](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Design)
+* [General Analisis](https://github.com/jonitinTm/Nuestro-proyecto/wiki/General-Analisis)
+* [UI](https://github.com/jonitinTm/Nuestro-proyecto/wiki/UI)
+
