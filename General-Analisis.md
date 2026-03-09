@@ -66,3 +66,11 @@ On the other hand, Shigeru Miyamoto is a japanese game developer born in 1952. H
 * [Jumpman instructions manual](https://evercade.info/wp-content/uploads/2022/07/Jumpman_-_1983_-_Epyx_Inc..pdf)
 * [fnac](https://www.fnac.es/Donkey-Kong-Historia-evolucion-y-legado-del-simio-mas-iconico-de-Nintendo/cp15628/w-4)
 
+## Index
+* [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
+* [Audio](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Audio)
+* [Design](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Design)
+* [General Analisis](https://github.com/jonitinTm/Nuestro-proyecto/wiki/General-Analisis)
+* [UI](https://github.com/jonitinTm/Nuestro-proyecto/wiki/UI)
+
+
