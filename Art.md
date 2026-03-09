@@ -113,6 +113,14 @@ Concept Art: Princess<br>
 Concept Art: Gameplay<br>
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/33de1394-4aab-4e22-a6de-87564cdb8da7" /><br>
 
+## Index
+* [Art](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Art) 
+* [Audio](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Audio)
+* [Design](https://github.com/jonitinTm/Nuestro-proyecto/wiki/Design)
+* [General Analisis](https://github.com/jonitinTm/Nuestro-proyecto/wiki/General-Analisis)
+* [UI](https://github.com/jonitinTm/Nuestro-proyecto/wiki/UI)
+
+
 
 
 
