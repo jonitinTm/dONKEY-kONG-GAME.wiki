@@ -2,7 +2,7 @@
 
 <img src="https://github.com/jonitinTm/dONKEY-kONG-GAME/blob/main/Wiki/LOGO.png" width="400" height="400" />
 
-Team photo
+
 
 
 
